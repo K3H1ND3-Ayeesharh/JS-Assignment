@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+         <input id="userAge" placeholder="Please input your date of birth here"><br><br>
+    <button onclick="retireCalcAge()">Check Retirement Year </button>
+        <script>
+            function retireCalcAge() {
+      const input = document.getElementById("userAge").value;
+      const birthYear = parseInt(input);
+      const retirementAge = 65;
+      const currentYear = new Date().getFullYear();
+
+      if (!birthYear || birthYear < 1900 || birthYear > currentYear) {
+        alert("Please enter a valid year of birth.");
+        return;
+      }
+
+      const retirementYear = birthYear + retirementAge;
+
+      if (retirementYear <= currentYear) {
+        alert(`You should have retired in retirementYear.`);
+       else 
+        alert(`'You will retire in the year'${retirementYear}`);
+      }
+    }
+
+    </script>
+</body>
+</html>
